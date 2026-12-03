@@ -16,7 +16,11 @@ const About: React.FC = () => {
         Interested in applying software and AI to reduce inequality, with a
         focus on privacy, human rights, and digital information rights.
       </p>
-      <p>Currently learning Chinese and Arabic.</p>
+      <h2>Fun facts</h2>
+      <ul>
+        <li>Learning a little Chinese and a little Arabic</li>
+        <li>Speak a good amount of French and Spanish</li>
+      </ul>
     </div>
   )
 }
