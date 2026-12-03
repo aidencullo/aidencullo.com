@@ -16,6 +16,11 @@ const About: React.FC = () => {
         Interested in applying software and AI to reduce inequality, with a
         focus on privacy, human rights, and digital information rights.
       </p>
+      <p>
+        What I'm most interested in right now is appraising AI systems —
+        assessing them, understanding how they work and how they
+        interoperate, and trying to gauge what their intentions are.
+      </p>
       <h2>Fun facts</h2>
       <ul>
         <li>Learning a little Chinese and a little Arabic</li>
