@@ -1,8 +1,4 @@
 import React from 'react';
-import PipenvTextLink from '@links/social/pipenv/PipenvTextLink/PipenvTextLink';
-import TrueorFalseTextLink from '@links/projects/TrueorFalseTextLink/TrueorFalseTextLink';
-import NoMailTextLink from '@links/projects/NoMailTextLink/NoMailTextLink';
-import SeatFinderTextLink from '@links/projects/SeatFinderTextLink/SeatFinderTextLink';
 import NotGPTTextLink from '@links/projects/NotGPTTextLink/NotGPTTextLink';
 import MusicPlayerTextLink from '@links/projects/MusicPlayerTextLink/MusicPlayerTextLink';
 import PublicArchiveTextLink from '@links/projects/PublicArchiveTextLink/PublicArchiveTextLink';
@@ -12,10 +8,6 @@ import './ProjectsSection.css';
 
 const ProjectsSection: React.FC = () => {
   const projects = [
-    PipenvTextLink,
-    TrueorFalseTextLink,
-    NoMailTextLink,
-    SeatFinderTextLink,
     NotGPTTextLink,
     MusicPlayerTextLink,
     PublicArchiveTextLink,
