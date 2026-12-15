@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from 'react'
 import ProfilePicture from './ProfilePicture/ProfilePicture'
 import BioText from './BioText/BioText'
 import BioLinks from './BioLinks/BioLinks'
+import CurrentProjects from './CurrentProjects'
 import './Bio.css'
 
 const welcomes = [
@@ -56,6 +57,7 @@ const Bio: React.FC = () => {
       <ProfilePicture />
       <BioText />
       <BioLinks />
+      <CurrentProjects />
     </div>
   )
 }
